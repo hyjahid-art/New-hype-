@@ -1,0 +1,6 @@
+{
+  "name": "Counsellor Workspace",
+  "description": "Centralized CRM platform for international education consultancies to manage students, university applications, document verification, and daily counselling operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
